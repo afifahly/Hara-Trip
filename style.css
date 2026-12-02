@@ -1,0 +1,1583 @@
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8FAFF;
+    color: #34445C;
+}
+
+/* HEADER */
+header {
+    background-color: #A9D6F5;
+    color: #294766;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+/* NAVIGASI */
+nav {
+    background-color: white;
+    text-align: center;
+    padding: 18px;
+    box-shadow: 0 2px 8px #dce5f0;
+}
+
+nav a {
+    color: #526A91;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #A88BD8;
+}
+
+/* HERO / BACKGROUND */
+.hero {
+    background:
+        linear-gradient(
+            rgba(75, 115, 170, 0.25),
+            rgba(75, 115, 170, 0.35)
+        ),
+        url("images/background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+ {
+    background:
+    linear-gradient(
+        rgba(55, 83, 120, 0.35),
+        rgba(55, 83, 120, 0.35)
+    ),
+    url("images/prau.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 130px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+/* TOMBOL */
+.tombol {
+    display: inline-block;
+    background-color: #C9B5EE;
+    color: #354763;
+    padding: 13px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.tombol:hover {
+    background-color: #B5DDB5;
+}
+
+/* SECTION */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #6688B5;
+    margin-bottom: 20px;
+}
+
+/* KARTU PAKET TRIP */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #dce3f2;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #8D78B8;
+    margin: 15px;
+}
+
+.card p {
+    margin: 10px;
+}
+
+.card a {
+    display: inline-block;
+    background-color: #B9DDBA;
+    color: #355C48;
+    padding: 10px 18px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background-color: #A9D6F5;
+}
+
+/* TENTANG KAMI */
+#tentang {
+    background-color: #EDE7FA;
+    line-height: 1.8;
+}
+
+/* KONTAK */
+#kontak {
+    background-color: #E6F5E7;
+}
+
+#kontak a {
+    display: inline-block;
+    background-color: #A9D6F5;
+    color: #294766;
+    padding: 12px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #A9D6F5;
+    color: #294766;
+    text-align: center;
+    padding: 22px;
+}
+
+/* SYARAT DAN KETENTUAN */
+#snk {
+    background-color: #F5F7FF;
+    padding: 50px 30px;
+}
+
+#snk h2 {
+    color: #6688B5;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #71809A;
+    margin-bottom: 30px;
+}
+
+/* CONTAINER KOTAK */
+.snk-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* DESAIN SETIAP KOTAK */
+.snk-card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(100, 120, 160, 0.15);
+    transition: 0.3s;
+}
+
+.snk-card:hover {
+    transform: translateY(-7px);
+}
+
+.snk-card h3 {
+    text-align: center;
+    margin: 12px 0 20px;
+    font-size: 21px;
+}
+
+.snk-icon {
+    text-align: center;
+    font-size: 35px;
+}
+
+/* WARNA MASING-MASING KOTAK */
+.booking {
+    background-color: #DCEEFF;
+    border-top: 5px solid #91C5F0;
+}
+
+.booking h3 {
+    color: #4F83B8;
+}
+
+.pembatalan {
+    background-color: #EEE6FA;
+    border-top: 5px solid #C5A9E9;
+}
+
+.pembatalan h3 {
+    color: #9476C0;
+}
+
+.reschedule {
+    background-color: #E2F4E2;
+    border-top: 5px solid #A8D9A8;
+}
+
+.reschedule h3 {
+    color: #60966B;
+}
+
+/* DAFTAR KETENTUAN */
+.snk-card ul {
+    padding-left: 20px;
+}
+
+.snk-card li {
+    color: #52627A;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+    .snk-container {
+        flex-direction: column;
+    }
+
+    .snk-card {
+        width: 100%;
+    }
+}
+
+/* SOSIAL MEDIA */
+.social-media {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #EAF2FF;
+}
+
+.social-media h3 {
+    color: #6688B5;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.social-media p {
+    color: #71809A;
+    margin-bottom: 20px;
+}
+
+/* SUSUNAN LOGO */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+/* KOTAK LOGO */
+.social-link {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 3px 10px #cbd8ed;
+    transition: 0.3s;
+}
+
+.social-link img {
+    width: 28px;
+    height: 28px;
+}
+
+/* EFEK HOVER */
+.social-link:hover {
+    transform: translateY(-7px);
+}
+
+/* FOOTER */
+footer {
+    background-color: #A9D6F5;
+    color: #294766;
+    text-align: center;
+    padding: 20px;
+}
+
+/* FLOATING WHATSAPP */
+.floating-wa {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+
+    bottom: 25px;
+    right: 25px;
+
+    background-color: #25D366;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.floating-wa img {
+    width: 32px;
+    height: 32px;
+}
+
+.floating-wa:hover {
+    transform: scale(1.12);
+    background-color: #1EBE5D;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+    .floating-wa {
+        width: 55px;
+        height: 55px;
+        bottom: 18px;
+        right: 18px;
+    }
+}
+
+/* JUDUL PAKET OPEN TRIP */
+.trip-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.trip-title h2 {
+    color: #6688B5;
+    font-size: 30px;
+    margin: 0;
+}
+
+.trip-logo {
+    font-size: 32px;
+    background-color: #E5EDFF;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 10px #D5DFF0;
+}
+
+.trip-subtitle {
+    color: #8795AC;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .trip-title h2 {
+        font-size: 21px;
+    }
+
+    .trip-logo {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+    }
+}
+
+/* TENTANG KAMI */
+.about-section {
+    background-color: #F5F7FF;
+    padding: 60px 8%;
+}
+
+/* JUDUL */
+.about-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.about-header span {
+    font-size: 30px;
+}
+
+.about-header h2 {
+    color: #6688B5;
+    font-size: 30px;
+}
+
+.about-intro {
+    text-align: center;
+    color: #8996AC;
+
+/* ANIMASI TEMA ALAM */
+.nature-animation {
+  position: fixed;
+  right: 18px;
+  top: 115px;
+  width: 65px;
+  height: 120px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Animasi daun */
+.nature-leaf {
+  position: absolute;
+  font-size: 23px;
+  animation: leafMove 4s ease-in-out infinite;
+}
+
+.leaf-one {
+  top: 10px;
+  right: 5px;
+}
+
+.leaf-two {
+  top: 65px;
+  right: 30px;
+  animation-delay: 1.5s;
+}
+
+/* Animasi kupu-kupu */
+.nature-butterfly {
+  position: absolute;
+  top: 38px;
+  right: 25px;
+  font-size: 20px;
+  animation: butterflyMove 5s ease-in-out infinite;
+}
+
+/* Gerakan daun */
+@keyframes leafMove {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  50% {
+    transform: rotate(25deg) translateY(8px);
+  }
+}
+
+/* Gerakan kupu-kupu */
+@keyframes butterflyMove {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-12px, -10px);
+  }
+  50% {
+    transform: translate(-22px, 5px);
+  }
+  75% {
+    transform: translate(-8px, 12px);
+  }
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+  .nature-animation {
+    right: 5px;
+    top: 100px;
+    transform: scale(0.75);
+    transform-origin: top right;
+  }
+}
+
+/* Menghormati pengaturan minim gerakan */
+@media (prefers-reduced-motion: reduce) {
+  .nature-leaf,
+  .nature-butterfly {
+    animation: none;
+  }
+}
+
+/* HEADER DAN NAVIGASI */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  gap: 20px;
+}
+
+/* LOGO DAN TITLE */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo h2 {
+  color: #6688B5;
+  margin: 0;
+  font-size: 23px;
+}
+
+.logo-icon {
+  font-size: 30px;
+}
+
+
+
+ .logo h2 {
+    font-size: 21px;
+  }
+}
+    margin: 15px 0 40px;
+}
+
+/* PROFIL */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #D6DFF0;
+}
+
+.about-description {
+    flex: 1;
+    text-align: left;
+}
+
+.about-description h3 {
+    color: #9476C0;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-description p {
+    color: #596B83;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* VISI DAN MISI */
+.vision-mission {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.about-card {
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px #DCE3F2;
+}
+
+.visi {
+    background-color: #DCEEFF;
+}
+
+.misi {
+    background-color: #EDE5FA;
+}
+
+.about-icon {
+    font-size: 35px;
+    text-align: center;
+}
+
+.about-card h3 {
+    text-align: center;
+    color: #6688B5;
+    margin: 15px;
+}
+
+.about-card p,
+.about-card li {
+    color: #596B83;
+    line-height: 1.8;
+}
+
+.about-card ul {
+    padding-left: 20px;
+}
+
+/* KEUNGGULAN */
+.advantage-title {
+    text-align: center;
+    color: #6688B5;
+    margin-bottom: 25px;
+}
+
+.advantage-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.advantage-card {
+    background-color: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px #DCE3F2;
+}
+
+.advantage-card:nth-child(even) {
+    background-color: #E2F4E2;
+}
+
+.advantage-card span {
+    font-size: 35px;
+}
+
+.advantage-card h3 {
+    color: #6688B5;
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+.advantage-card p {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* KOMITMEN */
+.about-commitment {
+    margin-top: 50px;
+    padding: 35px;
+    text-align: center;
+    background-color: #DCEEFF;
+    border-radius: 20px;
+}
+
+.about-commitment h3 {
+    color: #6688B5;
+    margin-bottom: 15px;
+}
+
+.about-commitment p {
+    color: #596B83;
+    font-style: italic;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-commitment strong {
+    color: #9476C0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    .vision-mission {
+        grid-template-columns: 1fr;
+    }
+
+    .advantage-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-header h2 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 480px) {
+    .advantage-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* FONT UNIK TITLE EXPLORE MOUNTAIN */
+.logo h2 {
+  font-family: 'Righteous', cursive;
+  font-size: 27px;
+  color: #FFFFFF;
+  -webkit-text-stroke: 1.2px #6688B5;
+  paint-order: stroke fill;
+  text-shadow: 2px 3px 0px #DCCBFA;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* Efek saat kursor diarahkan ke title */
+.logo h2:hover {
+  color: #C7EAC5;
+  -webkit-text-stroke: 1.2px #6688B5;
+  transition: 0.3s;
+}
+
+/* FAQ SECTION */
+.faq-section {
+  padding: 60px 8%;
+  background: linear-gradient(
+    135deg,
+    #EAF5FF,
+    #F4EDFF,
+    #E8F7E8
+  );
+}
+
+/* JUDUL FAQ */
+.faq-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.faq-header span {
+  font-size: 25px;
+  margin: 0 8px;
+}
+
+.faq-header h2 {
+  display: inline-block;
+  color: #6688B5;
+  font-family: 'Nunito', sans-serif;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.faq-header p {
+  color: #34445C;
+  line-height: 1.7;
+}
+
+/* KOTAK PERTANYAAN */
+.faq-container {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  background-color: #FFFFFF;
+  margin-bottom: 14px;
+  padding: 18px 22px;
+  border-radius: 15px;
+  border-left: 5px solid #A9D6F5;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.faq-item:nth-child(even) {
+  border-left-color: #DCCBFA;
+}
+
+.faq-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(102,136,181,0.15);
+}
+
+/* PERTANYAAN */
+.faq-item summary {
+  color: #6688B5;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 24px;
+  color: #9B85D5;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  color: #526176;
+  line-height: 1.8;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* HUBUNGI KAMI */
+.faq-contact {
+  text-align: center;
+  margin: 40px auto 0;
+}
+
+.faq-contact h3 {
+  color: #6688B5;
+  font-size: 21px;
+}
+
+.faq-contact p {
+  color: #526176;
+}
+
+.faq-button {
+  display: inline-block;
+  background-color: #C7EAC5;
+  color: #34445C;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.faq-button:hover {
+  background-color: #DCCBFA;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 40px 5%;
+  }
+
+  .faq-header h2 {
+    font-size: 23px;
+  }
+
+  .faq-item {
+    padding: 15px;
+  }
+
+  .faq-item summary {
+    font-size: 14px;
+  }
+}
+
+/* MEMBUAT MENU NAVIGASI BUBBLE */
+header.header .navbar {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+  margin-top: 20px !important;
+}
+
+header.header .navbar a.bubble {
+  display: inline-block !important;
+  padding: 11px 23px !important;
+  border-radius: 30px !important;
+  text-decoration: none !important;
+  color: #34445C !important;
+  font-family: 'Nunito', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 900 !important;
+  border: 2px solid transparent !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.12) !important;
+  transition: all 0.3s ease !important;
+}
+
+/* WARNA MASING-MASING MENU */
+header.header .navbar a.home {
+  background-color: #A9D6F5 !important;
+  border-color: #83BCE5 !important;
+}
+
+header.header .navbar a.paket {
+  background-color: #DCCBFA !important;
+  border-color: #BBA4E8 !important;
+}
+
+header.header .navbar a.tentang {
+  background-color: #C7EAC5 !important;
+  border-color: #A4D8A1 !important;
+}
+
+header.header .navbar a.kontak {
+  background-color: #FFD9C7 !important;
+  border-color: #F3B99C !important;
+}
+
+/* EFEK KETIKA KURSOR DIARAHKAN */
+header.header .navbar a.bubble:hover {
+  transform: translateY(-4px) scale(1.05) !important;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.18) !important;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+  header.header .navbar {
+    gap: 8px !important;
+  }
+
+  header.header .navbar a.bubble {
+    padding: 9px 15px !important;
+    font-size: 13px !important;
+  }
+}
+
+/* JAM DAN CUACA PENDAKIAN */
+.weather-section {
+  padding: 60px 7%;
+  background: linear-gradient(
+    135deg,
+    #EAF5FF,
+    #F4EDFF,
+    #E8F7E8
+  );
+}
+
+.weather-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.weather-heading h2 {
+  color: #6688B5;
+  font-family: 'Nunito', sans-serif;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.weather-heading p {
+  color: #526176;
+}
+
+.weather-clock {
+  display: inline-block;
+  background: white;
+  color: #6688B5;
+  padding: 12px 22px;
+  border-radius: 30px;
+  margin-top: 12px;
+  font-weight: bold;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* KARTU CUACA */
+.weather-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.weather-card {
+  padding: 25px 20px;
+  border-radius: 22px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.weather-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 9px 20px rgba(0,0,0,0.13);
+}
+
+.weather-card.prau {
+  border-top: 6px solid #A9D6F5;
+}
+
+.weather-card.lawu {
+  border-top: 6px solid #DCCBFA;
+}
+
+.weather-card.merbabu {
+  border-top: 6px solid #C7EAC5;
+}
+
+.weather-icon {
+  font-size: 42px;
+}
+
+.weather-card h3 {
+  color: #6688B5;
+  font-size: 22px;
+  margin: 12px 0 5px;
+}
+
+.weather-location {
+  color: #8995A5;
+  font-size: 13px;
+}
+
+.weather-info {
+  margin-top: 20px;
+  color: #34445C;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.weather-temp {
+  font-size: 32px;
+  font-weight: 900;
+  color: #6688B5;
+  margin: 12px 0;
+}
+
+.weather-condition {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.weather-note {
+  text-align: center;
+  color: #526176;
+  margin-top: 30px;
+  line-height: 1.7;
+}
+
+.weather-source {
+  text-align: center;
+  font-size: 12px;
+  color: #6688B5;
+}
+
+.weather-source a {
+  color: #6688B5;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+  .weather-container {
+    grid-template-columns: 1fr;
+  }
+
+  .weather-heading h2 {
+    font-size: 23px;
+  }
+
+  .weather-card {
+    padding: 22px;
+  }
+}
+
+/* TENTANG KAMI */
+.about-section {
+    padding: 60px 8%;
+    background: #F7FAFF;
+    text-align: center;
+}
+
+.about-section .section-title {
+    color: #6688B5;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* KOTAK UTAMA */
+.about-box {
+    padding: 25px;
+    margin: 22px auto;
+    border: 2px solid;
+    border-radius: 22px;
+    max-width: 1000px;
+    box-shadow: 0 5px 14px rgba(80, 110, 150, 0.10);
+    transition: 0.3s ease;
+}
+
+.about-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 20px rgba(80, 110, 150, 0.16);
+}
+
+.about-box h3 {
+    color: #527CA8;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.about-box p,
+.about-box li {
+    color: #34445C;
+    line-height: 1.8;
+}
+
+/* WARNA MASING-MASING KOTAK */
+.about-intro {
+    background: #EAF5FF;
+    border-color: #A9D6F5;
+}
+
+.about-vision {
+    background: #F0EAFE;
+    border-color: #DCCBFA;
+}
+
+.about-mission {
+    background: #ECF8EB;
+    border-color: #B9E1B5;
+}
+
+.about-advantage {
+    background: #FFF1E9;
+    border-color: #FFD0B8;
+}
+
+.about-slogan {
+    background: #E5F3F5;
+    border-color: #A9D6F5;
+}
+
+.about-box ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 22px;
+}
+
+/* KOTAK KEUNGGULAN */
+.advantage-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.advantage-item {
+    background: white;
+    border: 1.5px solid #DCCBFA;
+    border-radius: 16px;
+    padding: 20px 12px;
+}
+
+.advantage-item span {
+    font-size: 32px;
+}
+
+.advantage-item h4 {
+    color: #6688B5;
+    margin: 10px 0;
+}
+
+.advantage-item p {
+    font-size: 14px;
+}
+
+.about-slogan h2 {
+    color: #6688B5;
+    font-size: 26px;
+}
+
+.about-slogan p:first-of-type {
+    font-weight: bold;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+    .advantage-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        padding: 40px 5%;
+    }
+
+    .about-box {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .advantage-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* GALERI HARA TRIP */
+.gallery-section {
+    padding: 60px 8%;
+    background: #F7FAFF;
+    text-align: center;
+}
+
+.gallery-section .section-title {
+    color: #6688B5;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.gallery-subtitle {
+    color: #34445C;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* GRID FOTO */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* KOTAK FOTO */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    height: 260px;
+    border: 3px solid #DCCBFA;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 5px 14px rgba(80, 110, 150, 0.12);
+    transition: 0.3s ease;
+}
+
+.gallery-item:nth-child(3n+1) {
+    border-color: #A9D6F5;
+}
+
+.gallery-item:nth-child(3n+2) {
+    border-color: #DCCBFA;
+}
+
+.gallery-item:nth-child(3n) {
+    border-color: #B9E1B5;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(80, 110, 150, 0.2);
+}
+
+/* GAMBAR */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* TEKS DI ATAS FOTO */
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 35px 15px 18px;
+    color: white;
+    text-align: left;
+    background: linear-gradient(
+        transparent,
+        rgba(20, 35, 55, 0.85)
+    );
+}
+
+.gallery-caption h3 {
+    margin: 0 0 5px;
+    font-size: 19px;
+}
+
+.gallery-caption p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* PENUTUP GALERI */
+.gallery-closing {
+    max-width: 850px;
+    margin: 40px auto 0;
+    padding: 28px;
+    background: #EAF5FF;
+    border: 2px solid #A9D6F5;
+    border-radius: 22px;
+}
+
+.gallery-closing h3 {
+    color: #6688B5;
+    font-size: 23px;
+}
+
+.gallery-closing p {
+    color: #34445C;
+}
+
+.gallery-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 25px;
+    background: #DCCBFA;
+    color: #34445C;
+    border: 2px solid #BBA4E8;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.gallery-button:hover {
+    background: #C7EAC5;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+}
+
+/* MOUNTAIN WEATHER UPDATE */
+.weather-section {
+    padding: 60px 7%;
+    background: #F7FAFF;
+    text-align: center;
+}
+
+.weather-subtitle {
+    color: #34445C;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.weather-update-info {
+    background: #EAF5FF;
+    border: 2px solid #A9D6F5;
+    border-radius: 18px;
+    padding: 18px;
+    max-width: 500px;
+    margin: 0 auto 35px;
+    color: #34445C;
+}
+
+.weather-update-info p {
+    font-size: 14px;
+}
+
+#refreshWeather {
+    background: #DCCBFA;
+    color: #34445C;
+    border: 2px solid #BBA4E8;
+    border-radius: 25px;
+    padding: 11px 23px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#refreshWeather:hover {
+    background: #C7EAC5;
+    transform: scale(1.04);
+}
+
+#refreshWeather:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.weather-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.weather-card {
+    padding: 25px 18px;
+    border: 2px solid;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(80,110,150,.10);
+    color: #34445C;
+}
+
+.weather-blue {
+    background: #EAF5FF;
+    border-color: #A9D6F5;
+}
+
+.weather-lilac {
+    background: #F0EAFE;
+    border-color: #DCCBFA;
+}
+
+.weather-green {
+    background: #ECF8EB;
+    border-color: #B9E1B5;
+}
+
+.weather-card h3 {
+    color: #527CA8;
+    font-size: 21px;
+}
+
+.weather-location {
+    font-size: 13px;
+}
+
+.weather-icon {
+    font-size: 55px;
+    margin-top: 15px;
+}
+
+.weather-card h2 {
+    color: #527CA8;
+    font-size: 35px;
+    margin: 5px;
+}
+
+.weather-details {
+    background: rgba(255,255,255,.7);
+    border-radius: 14px;
+    padding: 12px;
+    margin: 20px 0;
+    text-align: left;
+    font-size: 13px;
+}
+
+.weather-details p {
+    margin: 9px 0;
+}
+
+.weather-card h4 {
+    color: #527CA8;
+    margin-top: 22px;
+}
+
+.hourly-list {
+    display: flex;
+    gap: 9px;
+    overflow-x: auto;
+    padding: 10px 2px;
+}
+
+.hourly-item {
+    min-width: 75px;
+    background: white;
+    border: 1px solid #DCCBFA;
+    border-radius: 12px;
+    padding: 12px 7px;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.hourly-item strong {
+    display: block;
+    color: #527CA8;
+    margin: 7px 0;
+}
+
+.hourly-item span {
+    display: block;
+    margin-top: 5px;
+}
+
+.weather-warning {
+    background: #FFF1E9;
+    border: 2px solid #FFD0B8;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: left;
+    color: #34445C;
+    line-height: 1.7;
+}
+
+@media(max-width: 900px) {
+    .weather-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .weather-container {
+        grid-template-columns: 1fr;
+    }
+}
